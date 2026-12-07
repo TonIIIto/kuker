@@ -1,4 +1,4 @@
-namespace Kuker.App;
+namespace Sharo.App;
 
 public class App : Application
 {
@@ -7,5 +7,5 @@ public class App : Application
     public App(MainPage mainPage) => _mainPage = mainPage;
 
     protected override Window CreateWindow(IActivationState? activationState) =>
-        new(new NavigationPage(_mainPage)) { Title = "Kuker" };
+        new(new NavigationPage(_mainPage)) { Title = "Sharo" };
 }

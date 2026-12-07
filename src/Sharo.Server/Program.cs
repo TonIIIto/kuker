@@ -1,11 +1,11 @@
-using Kuker.Core;
+using Sharo.Core;
 
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddSingleton<ScamAnalyzer>();
 
 var app = builder.Build();
 
-app.MapGet("/", () => "Kuker server работи.");
+app.MapGet("/", () => "Sharo server работи.");
 
 // POST /api/check  { "text": "..." }  ->  оценка от rules engine-а
 // TODO: добави BgGPT (Ollama / LM Studio) и SQLite история.

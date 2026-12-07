@@ -1,6 +1,6 @@
 using System.Text.RegularExpressions;
 
-namespace Kuker.Core.Rules;
+namespace Sharo.Core.Rules;
 
 /// <summary>Пример: линк в съобщението, особено скъсен линк.</summary>
 public sealed partial class LinkRule : IRule

@@ -5,10 +5,10 @@
     <OutputType>Exe</OutputType>
     <UseMaui>true</UseMaui>
     <SingleProject>true</SingleProject>
-    <RootNamespace>Kuker.App</RootNamespace>
+    <RootNamespace>Sharo.App</RootNamespace>
 
-    <ApplicationTitle>Kuker</ApplicationTitle>
-    <ApplicationId>com.tonito.kuker</ApplicationId>
+    <ApplicationTitle>Sharo</ApplicationTitle>
+    <ApplicationId>com.tonito.sharo</ApplicationId>
     <ApplicationDisplayVersion>0.1</ApplicationDisplayVersion>
     <ApplicationVersion>1</ApplicationVersion>
     <SupportedOSPlatformVersion>26.0</SupportedOSPlatformVersion>
@@ -20,6 +20,6 @@
     <PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\Kuker.Core\Kuker.Core.csproj" />
+    <ProjectReference Include="..\Sharo.Core\Sharo.Core.csproj" />
   </ItemGroup>
 </Project>

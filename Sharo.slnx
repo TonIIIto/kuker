@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Sharo.Core/Sharo.Core.csproj" />
+    <Project Path="src/Sharo.App/Sharo.App.csproj" />
+    <Project Path="src/Sharo.Server/Sharo.Server.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Sharo.Tests/Sharo.Tests.csproj" />
+  </Folder>
+</Solution>

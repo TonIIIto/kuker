@@ -1,4 +1,4 @@
-namespace Kuker.Core;
+namespace Sharo.Core;
 
 /// <summary>Крайна оценка за едно съобщение.</summary>
 public enum RiskLevel
