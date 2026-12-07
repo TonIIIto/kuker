@@ -1,6 +1,6 @@
-using Kuker.Core;
+using Sharo.Core;
 
-namespace Kuker.Tests;
+namespace Sharo.Tests;
 
 public class ScamAnalyzerTests
 {

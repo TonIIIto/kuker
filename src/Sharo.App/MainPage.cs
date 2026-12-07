@@ -1,13 +1,13 @@
-using Kuker.Core;
+using Sharo.Core;
 
-namespace Kuker.App;
+namespace Sharo.App;
 
 /// <summary>Първи екран: постави съобщение и провери дали е измама.</summary>
 public class MainPage : ContentPage
 {
     public MainPage(ScamAnalyzer analyzer)
     {
-        Title = "Kuker – Измама ли е?";
+        Title = "Sharo – Измама ли е?";
 
         var input = new Editor { Placeholder = "Постави съобщението тук…", HeightRequest = 160 };
         var result = new Label { FontSize = 18 };

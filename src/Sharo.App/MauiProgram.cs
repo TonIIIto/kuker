@@ -1,6 +1,6 @@
-using Kuker.Core;
+using Sharo.Core;
 
-namespace Kuker.App;
+namespace Sharo.App;
 
 public static class MauiProgram
 {

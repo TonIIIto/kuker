@@ -1,4 +1,4 @@
-namespace Kuker.Core.Rules;
+namespace Sharo.Core.Rules;
 
 /// <summary>Едно правило от rules engine-а. Връща точки риск и причина, ако съвпада.</summary>
 public interface IRule

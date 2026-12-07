@@ -1,6 +1,6 @@
-using Kuker.Core.Rules;
+using Sharo.Core.Rules;
 
-namespace Kuker.Core;
+namespace Sharo.Core;
 
 /// <summary>
 /// Rules engine: пуска всички правила и събира точките.

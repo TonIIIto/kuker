@@ -1,4 +1,4 @@
-namespace Kuker.Core.Rules;
+namespace Sharo.Core.Rules;
 
 /// <summary>Пример: думи, които създават усещане за спешност.</summary>
 public sealed class UrgencyRule : IRule

@@ -1,7 +1,7 @@
 using Android.App;
 using Android.Content.PM;
 
-namespace Kuker.App;
+namespace Sharo.App;
 
 [Activity(Theme = "@style/Maui.SplashTheme", MainLauncher = true,
     ConfigurationChanges = ConfigChanges.ScreenSize | ConfigChanges.Orientation | ConfigChanges.UiMode |
