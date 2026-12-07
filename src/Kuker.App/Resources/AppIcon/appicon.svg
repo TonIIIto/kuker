@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="456" height="456" viewBox="0 0 456 456">
+  <rect width="456" height="456" fill="#B3261E"/>
+  <path d="M228 80 L360 130 V230 C360 310 300 360 228 390 C156 360 96 310 96 230 V130 Z" fill="#FFFFFF"/>
+  <text x="228" y="290" font-family="Arial" font-size="170" font-weight="bold" text-anchor="middle" fill="#B3261E">K</text>
+</svg>
