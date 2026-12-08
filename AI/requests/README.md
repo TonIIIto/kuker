@@ -11,7 +11,7 @@
 | Б02 | claude.ai: „Anti-scam SMS“ (30.11–01.12.2026) | *TODO: Б02-anti-scam-sms.pdf* |
 | Б03 | проект „Anti_scam app“: нишка „Plan Kuker anti-scam app“ | *TODO: Б03-plan.pdf* |
 | Б04 | нишка „Create Kuker GitHub repo“ | *TODO: Б04-repo-skeleton.pdf* |
-| Б05 | нишка „Study all НОИТ rules for extra points“ | *TODO: Б05-rules-license-log.pdf* |
+| Б05, Б07 | нишка „Study all НОИТ rules for extra points“ | *TODO: Б05-rules-license-log.pdf* |
 | Б06 | нишка „Write NOIT registration declaration“ (и „Plan Kuker anti-scam app“) | *TODO: Б06-registration.pdf* |
 
 Никога не запазвай пароли, API ключове или ЕГН в тези файлове. Замени ги с `[API_KEY]` и т.н.
