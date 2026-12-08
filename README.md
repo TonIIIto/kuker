@@ -20,6 +20,11 @@
 | `src/Sharo.App` | Android приложението (.NET MAUI, Android 16 / API 36) |
 | `src/Sharo.Server` | ASP.NET Core сървър, който говори с BgGPT и пази история в SQLite |
 | `tests/Sharo.Tests` | Тестове (xUnit) |
+| `docs/` | Документация по Приложение 1 на регламента |
+| `assets/` | Картинки, икони, шрифтове |
+| `presentation/` | Презентация за защитата |
+| `demo/` | Демо видео |
+| `AI/` | Доказателства за използването на ИИ (Приложение 5) |
 
 ## Стартиране
 
@@ -32,6 +37,10 @@ dotnet run --project src/Sharo.Server  # пуска сървъра
 ```
 
 Приложението се пуска от Visual Studio с избран Android емулатор или телефон.
+
+## Лиценз
+
+Sharo се разпространява под [GNU General Public License v3](LICENSE), както изисква регламентът на НОИТ.
 
 ## Технологии
 
