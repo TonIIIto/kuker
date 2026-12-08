@@ -43,3 +43,6 @@ Thumbs.db
 
 # NOIT documentation PDF contains ЕГН: upload it only to edusoft, never to GitHub
 docs/noit/*.pdf
+
+# Exported AI chats: personal, go only into the edusoft archive
+AI/requests/*.pdf
