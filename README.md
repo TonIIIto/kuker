@@ -18,7 +18,7 @@
 |---|---|
 | `src/Sharo.Core` | Логиката: правила и оценка на риска (без UI) |
 | `src/Sharo.App` | Android приложението (.NET MAUI, Android 16 / API 36) |
-| `src/Sharo.Server` | ASP.NET Core сървър, който говори с BgGPT и пази история в SQLite |
+| `src/Sharo.Server` | ASP.NET Core сървър, който говори с BgGPT. Не пази съобщения, историята е само на телефона |
 | `tests/Sharo.Tests` | Тестове (xUnit) |
 | `docs/` | Документация по Приложение 1 на регламента |
 | `assets/` | Картинки, икони, шрифтове |
@@ -44,7 +44,7 @@ Sharo се разпространява под [GNU General Public License v3](L
 
 ## Технологии
 
-C#, .NET 10, .NET MAUI, ASP.NET Core, SQLite, BgGPT (Ollama / LM Studio).
+C#, .NET 10, .NET MAUI, ASP.NET Core, BgGPT (Ollama / LM Studio).
 
 ---
 
